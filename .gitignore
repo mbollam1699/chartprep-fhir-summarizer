@@ -1,0 +1,23 @@
+## .NET / Visual Studio
+[Dd]ebug/
+[Rr]elease/
+[Bb]in/
+[Oo]bj/
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+## Azure Functions
+local.settings.json
+
+## NuGet
+*.nupkg
+**/packages/*
+!**/packages/build/
+
+## Secrets
+*.env
+appsettings.*.json
+!appsettings.json
